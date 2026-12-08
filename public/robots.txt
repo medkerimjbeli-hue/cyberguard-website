@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://cyberguard.netlify.app/sitemap.xml
+# Add the public sitemap URL after the final Netlify domain is chosen.
