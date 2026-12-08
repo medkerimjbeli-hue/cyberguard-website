@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace YOUR_NETLIFY_SITE with the deployed Netlify subdomain before launch. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cyberguard.netlify.app/</loc></url>
-  <url><loc>https://cyberguard.netlify.app/faq</loc></url>
-  <url><loc>https://cyberguard.netlify.app/download</loc></url>
-  <url><loc>https://cyberguard.netlify.app/feedback</loc></url>
+  <url><loc>https://YOUR_NETLIFY_SITE.netlify.app/</loc></url>
+  <url><loc>https://YOUR_NETLIFY_SITE.netlify.app/faq</loc></url>
+  <url><loc>https://YOUR_NETLIFY_SITE.netlify.app/download</loc></url>
+  <url><loc>https://YOUR_NETLIFY_SITE.netlify.app/feedback</loc></url>
 </urlset>
