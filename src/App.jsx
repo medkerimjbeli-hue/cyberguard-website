@@ -4,7 +4,8 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, ChevronRight, 
 
 const APP="https://github.com/medkerimjbeli-hue/cyberguard-cli";
 const RELEASES=APP+"/releases";
-const LOGO="https://raw.githubusercontent.com/medkerimjbeli-hue/cyberguard-cli/main/assets/cyberguard-icon.png";\nconst WORDMARK="https://raw.githubusercontent.com/medkerimjbeli-hue/cyberguard-cli/main/assets/cyberguard-icon-master.png";
+const LOGO="https://raw.githubusercontent.com/medkerimjbeli-hue/cyberguard-cli/main/assets/cyberguard-icon.png";
+const WORDMARK="https://raw.githubusercontent.com/medkerimjbeli-hue/cyberguard-cli/main/assets/cyberguard-icon-master.png";
 const SHOTS=[
  ["Dashboard","01_Dashboard_Dark.png","A live overview of your local security workspace."],
  ["Password Analyzer","02_Password_Analyzer_Dark.png","Understand password composition and improve it."],
