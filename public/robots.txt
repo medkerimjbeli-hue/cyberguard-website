@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyberguard.netlify.app/sitemap.xml
